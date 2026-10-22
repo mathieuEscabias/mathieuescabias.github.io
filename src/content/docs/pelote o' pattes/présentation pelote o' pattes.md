@@ -1,5 +1,5 @@
 ---
-title: présentation pelote o' pattes
+title: présentation pelote o'pattes
 image: "@assets/docs/projets/chat-qui-dort.png"
 imageAlt: "chat et logo pelotte o pattes"
 pubDate: 2024-08-03

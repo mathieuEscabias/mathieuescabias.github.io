@@ -1,5 +1,5 @@
 ---
-title: Petit programmes
+title: Petit programmes et logiciel
 description: Toutes mes réalisations
 image: "@assets/docs/projets/despanisator.png"
 imageAlt: Image du programme despanisator

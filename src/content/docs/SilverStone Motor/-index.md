@@ -1,6 +1,6 @@
 ---
 title: SilverStone Motor
-description: Site vitrine conçu pour une association dédiée à la préservation des animaux.
+description: Site E-commerce d'accesoire moto en ligne.
 image: "@assets/docs/projets/logo-silverstone.png"
 imageAlt: Logo de CPA
 date: 2021-03-01
