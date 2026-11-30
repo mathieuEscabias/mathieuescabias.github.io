@@ -2,7 +2,7 @@
 title: conversion de CSV pour shopify
 image: "@assets/docs/projets/curiosité-décoration.webp"
 imageAlt: "Logo Curiosité"
-pubDate: 2026-10-05
+date: 2026-10-05
 author: [mathieu-escabias]
 ---
 

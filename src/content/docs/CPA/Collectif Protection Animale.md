@@ -2,7 +2,7 @@
 title: Mon premier site internet
 image: "@assets/docs/projets/CPA.png"
 imageAlt: "Logo de CPA"
-pubDate: 2021-02-02
+date: 2021-02-02
 author: [mathieu-escabias]
 ---
 

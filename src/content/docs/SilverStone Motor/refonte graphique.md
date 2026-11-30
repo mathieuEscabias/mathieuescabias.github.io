@@ -2,7 +2,7 @@
 title: Refonte graphique
 image: "@assets/docs/projets/silverstone-motor.png"
 imageAlt: "Photo de Silverstone"
-pubDate: 2023-05-15
+date: 2023-05-15
 author: [mathieu-escabias]
 ---
 

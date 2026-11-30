@@ -2,7 +2,7 @@
 title: Présentation de curiosité-décoration
 image: "@assets/docs/projets/curiosité-décoration.webp"
 imageAlt: "Logo Curiosité"
-pubDate: 2026-05-02
+date: 2026-05-02
 author: [mathieu-escabias]
 ---
 

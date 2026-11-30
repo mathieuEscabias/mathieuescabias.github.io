@@ -2,7 +2,7 @@
 title: Site de restaurant semi gastrinomique pour les gourmets
 image: "@assets/docs/projets/logo-croise.png"
 imageAlt: "Logo de la croisée des gourmets"
-pubDate: 2024-02-24
+date: 2024-02-24
 author: [mathieu-escabias, lory-mattolini]
 ---
 
