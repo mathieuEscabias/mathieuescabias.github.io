@@ -1,5 +1,6 @@
-import { defineCollection, reference, z } from "astro:content";
+import { defineCollection, reference } from "astro:content";
 import { glob } from "astro/loaders";
+import { z } from "astro/zod";
 
 // May also need to update /src/types/index.d.ts when updating this file
 // When updating the set of searchable collections, update collection List in /src/pages/search.astro
