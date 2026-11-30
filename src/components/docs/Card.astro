@@ -10,8 +10,8 @@ interface Props {
 const { entry } = Astro.props;
 const { title, image, imageAlt, date } = entry.data;
 
-// --- Badge NEW : au moins un doc du dossier a moins de 18 mois ---
-const NEWS_MONTHS = 18;
+// --- Badge NEW : au moins un doc du dossier a moins de 12 mois ---
+const NEWS_MONTHS = 12;
 
 const isRecent = (d?: Date, months = NEWS_MONTHS) => {
   if (!d) return false;
