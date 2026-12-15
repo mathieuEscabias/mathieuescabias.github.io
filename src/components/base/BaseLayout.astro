@@ -22,9 +22,10 @@ const { title, description, image, noindex, canonical } = Astro.props;
 
 const siteTitle = "Develocoeur";
 const siteDescription = "Création de sites web accessibles, humains et adaptés à votre budget";
-const siteImage = "@assets/og-image.png";
+const siteImage = "/og-image.png";
 const siteAuthor = "Mathieu Escabias";
-const baseUrl = "/";
+const pageUrl = new URL(Astro.url.pathname, Astro.site);
+const ogImage = new URL(image ?? siteImage, Astro.site);
 ---
 
 <!DOCTYPE html>
@@ -75,7 +76,7 @@ const baseUrl = "/";
       {plainify(title ? title : siteTitle)}
     </title>
 
-    {canonical && <link rel="canonical" href={canonical} item-prop="url" />}
+    <link rel="canonical" href={canonical ?? pageUrl} />
     {noindex && <meta name="robots" content="noindex,nofollow" />}
 
     <meta
@@ -89,24 +90,15 @@ const baseUrl = "/";
       content={plainify(description ? description : siteDescription)}
     />
     <meta property="og:type" content="website" />
-    <meta
-      property="og:url"
-      content={`${baseUrl}/${Astro.url.pathname.replace("/", "")}`}
-    />
-    <meta
-      property="og:image"
-      content={`${baseUrl}${image ? image : siteImage}`}
-    />
+    <meta property="og:url" content={pageUrl} />
+    <meta property="og:image" content={ogImage} />
 
     <meta name="twitter:title" content={plainify(title ? title : siteTitle)} />
     <meta
       name="twitter:description"
       content={plainify(description ? description : siteDescription)}
     />
-    <meta
-      name="twitter:image"
-      content={`${baseUrl}${image ? image : siteImage}`}
-    />
+  <meta name="twitter:image" content={ogImage} />
     <meta name="twitter:card" content="summary_large_image" />
 
     <!-- Katex -->
